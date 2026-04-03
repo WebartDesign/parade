@@ -63,7 +63,7 @@
     "@vitest/coverage-v8": "^4.0.16",
     "@vitest/ui": "^4.0.16",
     "autoprefixer": "^10.4.17",
-    "electron": "^31.0.0",
+    "electron": "^39.8.4",
     "electron-builder": "^24.13.0",
     "happy-dom": "^20.0.11",
     "postcss": "^8.4.35",
